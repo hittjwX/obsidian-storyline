@@ -131,3 +131,41 @@ For **Locations**, the control is a multi-select list, not a tag field. On Windo
 **Map Notes** is one notes field for that Location entry; it doesn’t change based on which connected location you select. For example, put notes about Paris on Paris’s own Location entry. The tags shown in the older image appear to be from an earlier version of the interface; location links are now chosen from the entity list.
 
 Finally, *Relationship history (optional)* can’t currently be hidden independently. You can collapse the whole Relationships section, but that also hides its character-to-character relation fields. The separate *Entity Relationships* section is outside it.
+
+
+
+### Can I copy a manscript into the Scenes folder and automatically see it in the Corkboard or Kanban?
+
+If you have a single manuscript that you will split as a scene, then you can modify the front matter to have it show. However, a faster and safer approach is to ingest the file.
+
+A specific YAML front matter is required for a scene to appear in the Corkboard or Kanban. When migrating an existing manuscript, open the StoryLine project, then right-click each file and select "Convert to scene."
+
+When you have multiple chapters in your `manuscript` folder, ingesting helps you maintain order.
+
+Do this in the order you want the scenes to appear. The original markdown file will move into the scene folder, and the word count and stats will update. Think of this as ingesting the scene.
+
+This behavior is desired because it gives you the most control. As you add the scenes, you'll be able to assign characters, locations, and a synopsis. This avoids conflicts from previous front matter.
+
+While you can edit scenes in Obsidian, or any Markdown tool, changing the front matter can cause problems. If you need a place to organize files from outside of Obsidian, use the Notes folder.
+
+The notes won't automatically show up on the Corkboard, but you can see them in the navigation. Imagine how jumbled the Corkboard or Kanban would be if dropping into the folders automatically updated the interface.
+
+If you are a glutton for punishment, you can bulk change YAML front matter. For a scene to show up automatically, drop the file in the scene folder and add the following YAML front matter.
+
+```yaml
+type: scene
+title: Needs A Title
+status: idea
+```
+
+The card will show up in a few seconds. There will be no particular order, and word counts won't update until you edit that scene in Storyline. The `Scene` folder will be a jumbled mess.
+
+I have bulk-moved around scenes by changing front matter; it works. If you don't have any "Setup / Payoff" associations, you can even rename files manually.
+
+Yet ingesting with "Convert to scene" moves the publication forward. You deliberately incorporate materials, update stats, have well-formed front matter, and can start with metadata associations.
+
+A drag-and-drop isn't moving your manuscript forward as much as ingesting via "Convert to scene" does. A bulk text replace can get the `type: scene` in place quickly. 
+
+Yet you'll need to sort the order manually, since it won't be preserved from the original manuscript.
+
+Treating the ingestion as an editing session brings the previous materials into the `Scene` folder; then you can add Character and Location metadata. You can then make decisions about Synopsis and Conflict. Context improves. 
