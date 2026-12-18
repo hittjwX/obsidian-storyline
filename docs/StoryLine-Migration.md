@@ -1,5 +1,9 @@
 # How To Migrate Your Book Into StoryLine
 
+## Objective
+
+As a result of this guide you will be able to migrate an existing writing project into StoryLine with the least friction.
+
 ## Overview
 
 - From a bunch of notes to a clean manuscript is critical for authors who want to get published.
